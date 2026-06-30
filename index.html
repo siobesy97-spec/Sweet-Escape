@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Product Cards</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fff0f5;
+        }
+
+        h1 {
+            color: #ff69b4;
+            font-weight: bold;
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(255, 182, 193, 0.4);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .btn-pink {
+            background-color: #ff69b4;
+            color: white;
+        }
+
+        .btn-pink:hover {
+            background-color: #ff4f9a;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container py-5">
+    <h1 class="text-center mb-5">🌸 Our Products 🌸</h1>
+
+    <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="planner.jpg"
+                     class="card-img-top"
+                     alt="Pink Planner">
+
+                <div class="card-body">
+                    <h5 class="card-title">Pink Planner</h5>
+
+                    <p class="card-text">
+                        Stay organized with this cute and stylish planner perfect for daily use.
+                    </p>
+
+                    <a href="#" class="btn btn-pink">Buy Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 (Tallest Card) -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="notebook.jpg"
+                     class="card-img-top"
+                     alt="Flower Notebook">
+
+                <div class="card-body">
+                    <h5 class="card-title">Flower Notebook</h5>
+
+                    <p class="card-text">
+                        A beautiful floral notebook for notes, journaling, creativity,
+                        school projects, daily planning, and personal reflections.
+                        Designed with elegant flower patterns and high-quality paper
+                        to make every page enjoyable to use.
+                    </p>
+
+                    <a href="#" class="btn btn-pink">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="cuteballpen.jpg"
+                     class="card-img-top"
+                     alt="Cute Pen Set">
+
+                <div class="card-body">
+                    <h5 class="card-title">Cute Pen Set</h5>
+
+                    <p class="card-text">
+                        A collection of colorful pens that make writing more fun and enjoyable.
+                        Smooth ink flow and comfortable grip.
+                    </p>
+
+                    <a href="#" class="btn btn-pink">Buy Now</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+```
